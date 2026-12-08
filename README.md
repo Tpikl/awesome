@@ -24,6 +24,10 @@ The active theme is set in `rc.lua` via `beautiful.init()`.
 Each theme lives in its own directory under `themes/` and is self-contained (Lua config + assets).
 Current default: **archpad**.
 
+## Testing
+
+- **Notifications:** `notify-send -i /path/to/large/image.png "Title" "Body text"` to test size constraints with images and long text.
+
 ## Dependencies
 
 - [awesome 4.3](https://archlinux.org/packages/extra/x86_64/awesome/)
